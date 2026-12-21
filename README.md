@@ -1,8 +1,11 @@
 # Hi, I'm [Axel Ayala Cruz] 👋
 **Game Developer** | Unity (C#) · Unreal Engine (Blueprints)
 
-I've been building games and gameplay systems for [2+ years], working with
-studios and independent clients. Most of my professional work is under NDA
+Game Developer with 2+ years of experience building gameplay systems,
+multiplayer networking, and mobile releases (Android/iOS) across Unity (C#),
+Unreal Engine, and Roblox (Lua). Led technical direction on studio projects,
+including architecture, task delegation, optimization, and live bug fixing.
+Most of my professional work is under NDA
 or owned by third parties, so this profile showcases **original code samples**
 that reflect how I write and structure gameplay code.
 
