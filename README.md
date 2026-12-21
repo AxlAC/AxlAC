@@ -14,7 +14,7 @@ Unity · C# · Unreal Engine · Blueprints · Git · [other tools]
 
 ## 📂 Featured Work
 - [unity-code-samples]: Gameplay systems in C#
-- [My game on itch.io]([link](https://axel-ac.itch.io/)): Playable project
+- [My game on itch.io](https://axel-ac.itch.io/): Playable project
 
 ## 💼 Professional Experience (Private Projects)
 
