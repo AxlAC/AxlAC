@@ -1,4 +1,4 @@
-# Hi, I'm [Axel Ayala Cruz] 👋
+# Hi, I'm Axel Ayala Cruz 👋
 **Game Developer** | Unity (C#) · Unreal Engine (Blueprints)
 
 Game Developer with 2+ years of experience building gameplay systems,
