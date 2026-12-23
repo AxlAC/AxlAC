@@ -31,7 +31,7 @@ Unity · C# · Unreal Engine · Blueprints · Git · [other tools]
 - Created the **character shop** (purchase flow) and **skin selection** system
 - Integrated **music and audio management** and the **intro cinematic**
 
-*Source code is private under contract. Original code samples of these systems are available in [unity-code-samples](https://github.com/tu-usuario/unity-code-samples).*
+*Source code is private under contract. Original code samples of these systems are available in [unity-code-samples](https://github.com/AxlAC/AxlAC/tree/main/unity-code-samples).*
 
 ### Mon-E: Your Financial Mentor - Mobile App (Unity 6 / C#)
 **Role:** Lead Developer & Sole Front-End Programmer · **Platform:** Android / iOS · [Google Play](https://play.google.com/store/apps/details?id=com.MostStudio.MonE&pcampaignid=web_share)
